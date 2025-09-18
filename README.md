@@ -25,7 +25,7 @@
 
 # Installation
 
-### Option 2: Portable Application (Recommended)
+### Option 1: Portable Application (Recommended)
 1. Download the .zip file with the portable application from [DirectAccess 1.0.0](https://github.com/AlejandroJIMBUI/DirectAccess/releases/tag/1.0.0).
 2. Unzip the .zip file ([7-Zip](https://www.7-zip.org/) recommended).
 3. Once the .zip file is unzipped, Run the DirectAccess.exe file.
